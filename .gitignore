@@ -1,0 +1,6 @@
+env.fish
+results.md
+fixtures/
+logs/
+*.log
+.claude/
